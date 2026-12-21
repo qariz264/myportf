@@ -1,0 +1,14 @@
+/* TEAM */
+  Developer & Founder: Stephen Kariuki
+  Role: Software Developer, Software Engineer, Technology Specialist, Founder of Alpha Tech
+  Location: Kenya
+  Site: https://www.stephenkariuki.co.ke/
+  Contact: stephenkariuki955@gmail.com
+  GitHub: https://github.com/qariz264
+  LinkedIn: https://www.linkedin.com/in/stephen-kariuki-74492b247
+
+/* SITE */
+  Last update: 2026/12/20
+  Language: English
+  Standards: HTML5, CSS3, TypeScript, Schema.org JSON-LD, OpenGraph
+  Stack: React, Vite, Tailwind CSS

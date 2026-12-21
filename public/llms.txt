@@ -1,0 +1,44 @@
+# Stephen Kariuki — Software Developer & Engineer in Kenya
+
+> Official portfolio of Stephen Kariuki, a Software Developer, Technology Specialist, Digital Product Builder, and Founder of Alpha Tech based in Kenya.
+
+- Website: https://www.stephenkariuki.co.ke/
+- Location: Kenya
+- Email: stephenkariuki955@gmail.com
+- WhatsApp: +254 117 334 197 (0117334197)
+- GitHub: https://github.com/qariz264
+- LinkedIn: https://www.linkedin.com/in/stephen-kariuki-74492b247
+- Education: Bachelor of Technology in Information Technology (BTIT), Technical University of Mombasa (2025 – Present)
+- Venture: Founder, Alpha Tech
+
+## Services & Focus
+- Custom web application development and responsive design
+- Software engineering and digital product development
+- Cloud database and backend integration (Firebase, Supabase)
+- Production deployment, Vercel hosting, custom domain and DNS management
+- AI-powered application development and workflow automation (Google AI Studio, n8n)
+
+## Active Live Projects
+- Fishing With Nelson (https://fishingwithnelson.co.ke): Digital fishing equipment catalogue that allows customers to explore available fishing gear and make enquiries.
+- HomeHaven (https://myhomehaven.co.ke): Property listing platform connecting landlords with prospective tenants, making property discovery and listing easier.
+- MyCareer (https://mycareer.co.ke): Career and education assistance platform providing guidance and resources to help users navigate academic opportunities and career pathways.
+- Fix My Country (https://fixmycountry.co.ke): Civic engagement and accountability platform where citizens can report community challenges, share ideas and propose solutions for relevant authorities.
+- Mwalimu: Interactive educational technology platform centered on intelligent tutoring, content discovery, and student analytics.
+
+## Archived Concepts (Dumped Project Pool)
+- AlphaCV AI: AI-powered CV creation platform featuring 30+ templates, ATS optimization, real-time preview, and PDF export (paused / set aside).
+- Alpha Arena: Competitive gaming platform concept exploring contribution-based player-versus-player lobbies (concept / set aside; not an operational payment or betting system).
+
+## Technical Skills
+- Programming Languages: HTML, CSS, JavaScript, C, C++, C#, Python
+- Frameworks & Runtimes: Next.js, Node.js
+- Databases & Backend: Firebase, Supabase, database integration, backend service integration
+- Development Tools: Visual Studio Code, Git, GitHub, npm
+- Deployment & Infrastructure: Vercel, website deployment, domain configuration and management, DNS configuration, web hosting
+- AI & Automation: Google AI Studio, AI-powered application development, AI feature integration, AI-assisted content generation, workflow automation (n8n)
+- Software Development Concepts (Applied): Object-oriented programming, data structures and algorithms, problem-solving and logical thinking, database management concepts, systems analysis and design, web application development, responsive web design, computer architecture, operating systems
+- Networking Concepts (Study): Networking fundamentals, IP addressing and subnetting, OSI and TCP/IP models, network devices, protocols and topologies
+
+## Certifications
+- Frontier Engineering Challenge 2026 — Certificate of Participation (micro1, Sep 10, 2026): https://www.stephenkariuki.co.ke/assets/aistudio/m1_6fc96c88.pdf
+- Sovrano AI Certificate (ID: SOV-DGSJH1DY): https://app.sovrano.ai/certificate?certId=SOV-DGSJH1DY&utm_source=user&utm_medium=referral&utm_campaign=certificateShare

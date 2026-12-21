@@ -1,0 +1,4 @@
+Contact: mailto:stephenkariuki955@gmail.com
+Canonical: https://www.stephenkariuki.co.ke/.well-known/security.txt
+Preferred-Languages: en
+Expires: 2027-12-20T23:59:59.000Z

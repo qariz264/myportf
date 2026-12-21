@@ -149,11 +149,11 @@ export function SkillsApp({ onOpenProject }: SkillsAppProps) {
               Technical Skills
             </h1>
             <p className="text-sm text-slate-600 mt-1">
-              Practical development tools, cloud platforms, AI tooling, and BTIT academic foundations.
+              Applied development tools, languages, cloud platforms, AI tooling, software concepts, and networking study foundations.
             </p>
           </div>
           <div className="text-xs text-slate-500 font-mono tabular-nums whitespace-nowrap shrink-0">
-            {SKILLS_CONFIG.length} categories · {practicalCount} practical · {academicCount} academic
+            {SKILLS_CONFIG.length} categories · {practicalCount} applied · {academicCount} study
           </div>
         </header>
 
@@ -167,8 +167,8 @@ export function SkillsApp({ onOpenProject }: SkillsAppProps) {
             {(
               [
                 { id: 'all', label: 'All Skills' },
-                { id: 'practical', label: 'Practical Tools & Stack' },
-                { id: 'academic', label: 'Academic Study' },
+                { id: 'practical', label: 'Applied Skills' },
+                { id: 'academic', label: 'Networking Study' },
               ] as const
             ).map((tab) => (
               <button
@@ -260,10 +260,10 @@ export function SkillsApp({ onOpenProject }: SkillsAppProps) {
                 category.id === 'software-concepts' && selectedCategory === 'all';
               const categoryMeta =
                 category.track === 'academic'
-                  ? 'Academic & Core Concepts'
+                  ? 'Networking Study'
                   : category.track === 'mixed'
-                    ? 'Practical & Academic'
-                    : 'Practical Tools & Stack';
+                    ? 'Applied & Networking Study'
+                    : 'Applied Skills';
 
               return (
                 <section
@@ -417,7 +417,7 @@ export function SkillsApp({ onOpenProject }: SkillsAppProps) {
 
         {/* Quiet distinction note */}
         <p className="text-[11.5px] text-slate-500 pt-1">
-          Practical items reflect hands-on software development tools, cloud services, and deployment workflows. Items labeled <strong className="font-medium text-slate-700">Study</strong> represent foundational areas covered in B.Tech. in Information Technology coursework. Click any skill with linked projects to open the project directly.
+          Items labeled <strong className="font-medium text-slate-700">Applied</strong> reflect hands-on software development, languages, tools, cloud services, deployment workflows, and engineering fundamentals. Items labeled <strong className="font-medium text-slate-700">Study</strong> cover computer networking concepts in B.Tech. in Information Technology coursework. Click any skill with linked projects to open the project directly.
         </p>
       </div>
     </div>

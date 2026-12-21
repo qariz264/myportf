@@ -1,0 +1,22 @@
+# robots.txt for https://www.stephenkariuki.co.ke/
+User-agent: *
+Allow: /
+
+# Major search engines & AI answer engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: LinkedInBot
+Allow: /
+
+User-agent: Twitterbot
+Allow: /
+
+Host: https://www.stephenkariuki.co.ke
+Sitemap: https://www.stephenkariuki.co.ke/sitemap.xml

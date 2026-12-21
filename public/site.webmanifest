@@ -1,0 +1,19 @@
+{
+  "name": "Stephen Kariuki — Software Developer & Engineer in Kenya",
+  "short_name": "Stephen Kariuki",
+  "description": "Portfolio of Stephen Kariuki — Software Developer, Technology Specialist, and Founder of Alpha Tech in Kenya.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0d1914",
+  "theme_color": "#164e3a",
+  "lang": "en",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
